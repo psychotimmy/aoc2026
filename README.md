@@ -1,5 +1,5 @@
 # Advent of Code 2026
-Advent of Code 2026 in Modern Fortran. Examples use gfortran 16.2.0 and hence some Fortran 2023 constructs. A Raspberry Pi 4B running Raspberry PiOS (Debian Trixie) was used for the puzzles.
+Advent of Code 2026 in Modern Fortran. Solutions use gfortran 16.2.0 and hence some Fortran 2023 constructs. A Raspberry Pi 4B running Raspberry PiOS (Debian Trixie) was used for the puzzles.
 
 **gfortran -O3 -o** *file* *file.f90* to compile.
 
