@@ -17,4 +17,4 @@ Advent of Code 2026 in Modern Fortran. Solutions use gfortran 16.2.0 and hence m
 
 **Day 6** To do.
 
-**Day 7** Part 1 is just an exhaustive set of substitutions and the result for the shovel drops out in 0.18s. That approach won't work for Part 2 however, so it's back to the drawing board!
+**Day 7** Part 1 is just an exhaustive set of substitutions and the result for the shovel drops out in 0.18s. Using complex numbers and arithmetic simplifies the code. That approach won't work for Part 2 however, so it's back to the drawing board!
