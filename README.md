@@ -18,3 +18,5 @@ Advent of Code 2026 in Modern Fortran. Solutions use gfortran 16.2.0 and hence m
 **Day 6** I'm pleased with my algorithm for part 1 (Find the corners, find the distance between two adjacent corners, then find the vertex that is this distance from any two corners as this will be the centre of the square), less pleased with the scruffy implementation and duplication of code between the shortestpath and allpaths subroutines. It runs quickly - 0.04s. I *think* part 2 can build on this approach, but I've not had time to investigate it further as yet. 
 
 **Day 7** Part 1 is just an exhaustive set of substitutions and the result for the shovel drops out in 0.18s. Using complex numbers and arithmetic simplifies the code. That approach won't work for Part 2 however, so it's back to the drawing board!
+
+**Day 8** A simple string handling method is sufficient to solve part 1 - 0.008s for day8-1.f90 to produce the result. This method won't work for part 2 as I don't have enough memory, cpu power or time until the heat death of the universe to compute it this way! I'm sure there's some mathematical pattern/formula that will help, but I'm still working on it ... 
