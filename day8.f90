@@ -65,7 +65,7 @@ recursive character function getletter(seed,atpos) result(letter)
 
   integer(int64) :: n,nstart,ourpos,posoff,newpos
 
-! If we're within the seed, then return the letter at position atpos+1
+! If we're within the seed, then return the letter at position atpos
   if (atpos<=len_trim(seed)) then 
     letter=seed(atpos:atpos)
     return
