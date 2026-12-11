@@ -85,13 +85,9 @@ subroutine run(code,acc)
     call convertops(op1,op2,acc,v1,v2)
 
     ! Only allowable comparisons are > and <
-    if (opr=='>') then 
-      ctrue=(v1>v2)
-    else
-      ctrue=(v1<v2)
-    end if
+    ctrue=(opr=='>' ? v1>v2:v1<v2)
 
-    ! Set str to be the instruction (not used if conditional evaluated false)
+    ! Reset str to be the instruction (not used if conditional evaluated false)
     str=code(1:index(code,'if')-1)
   end if
 
@@ -101,15 +97,11 @@ subroutine run(code,acc)
   if (ctrue) then
     call parse(str,op1,op2,opr)
 
-  ! Convert operands to int64s
+    ! Convert operands to int64s
     call convertops(op1,op2,acc,v1,v2)
 
-  ! Only allowable operators are + and -
-    if (opr=='+') then 
-      acc=v1+v2
-    else
-      acc=v1-v2
-    end if
+    ! Only allowable operators are + and -
+    acc=(opr=='+' ? v1+v2:v1-v2)
   end if
 
 end subroutine run
